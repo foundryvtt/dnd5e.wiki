@@ -13,3 +13,4 @@
 - [Hooks](Hooks)
 - [Roll Formulas](Roll-Formulas)
 - [Frequently Asked Questions](FAQ)
+- [Modifying Your Game with World Scripts](Modifying-Your-Game-with-Scripts)
