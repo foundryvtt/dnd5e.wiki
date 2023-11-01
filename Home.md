@@ -1,5 +1,6 @@
 # Welcome to the DnD5e FoundryVTT Wiki
 
+- [Active Effects Guide](Active-Effect-Guide)
 - [Advancement Overview](Advancement)
   - [Advancement User Guide](Advancement-User-Guide)
   - [Custom Class Example](Custom-Class-Advancement)  
