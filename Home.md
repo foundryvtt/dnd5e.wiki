@@ -3,7 +3,7 @@
 - [Active Effects Guide](Active-Effect-Guide)
 - [Advancement Overview](Advancement)
   - [Advancement User Guide](Advancement-User-Guide)
-  - [Custom Class Example](Custom-Class-Advancement)  
+  - [Custom Class Example](Custom-Class-Advancement)
   - Advancement Types
     - [Advancement Type: Ability Score Improvement](Advancement-Type-Ability-Score-Improvement)
     - [Advancement Type: Hit Points](Advancement-Type-Hit-Points)
@@ -12,6 +12,8 @@
     - [Advancement Type: Scale Value](Advancement-Type-Scale-Value)
     - [Advancement Type: Size](Advancement-Type-Size)
     - [Advancement Type: Trait](Advancement-Type-Trait)
+- Tutorials
+  - [Custom Races](Custom-Race-Tutorial)
 - [Dynamic Module Art](Dynamic-Module-Art)
 - [Enrichers](Enrichers)
 - [Frequently Asked Questions](FAQ)
