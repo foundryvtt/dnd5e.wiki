@@ -14,6 +14,7 @@
     - [Advancement Type: Trait](Advancement-Type-Trait)
 - Tutorials
   - [Custom Races](Custom-Race-Tutorial)
+- [Awards](Awards)
 - [Dynamic Module Art](Dynamic-Module-Art)
 - [Enrichers](Enrichers)
 - [Frequently Asked Questions](FAQ)
