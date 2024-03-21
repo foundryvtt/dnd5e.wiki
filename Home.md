@@ -21,4 +21,5 @@
 - [Hooks](Hooks)
 - [Roll Formulas](Roll-Formulas)
 - [Modifying Your Game with World Scripts](Modifying-Your-Game-with-Scripts)
+- [Summoning](Summoning)
 - [Contributing to the Wiki](Contributing-to-the-Wiki)
