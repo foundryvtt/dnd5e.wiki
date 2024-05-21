@@ -16,6 +16,7 @@
   - [Custom Races](Custom-Race-Tutorial)
 - [Awards](Awards)
 - [Dynamic Module Art](Dynamic-Module-Art)
+- [Enchantment](Enchantment)
 - [Enrichers](Enrichers)
 - [Frequently Asked Questions](FAQ)
 - [Hooks](Hooks)
