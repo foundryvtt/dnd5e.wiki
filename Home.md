@@ -3,7 +3,6 @@
 - [Active Effects Guide](Active-Effect-Guide)
 - [Advancement Overview](Advancement)
   - [Advancement User Guide](Advancement-User-Guide)
-  - [Custom Class Example](Custom-Class-Advancement)
   - Advancement Types
     - [Advancement Type: Ability Score Improvement](Advancement-Type-Ability-Score-Improvement)
     - [Advancement Type: Hit Points](Advancement-Type-Hit-Points)
@@ -12,15 +11,18 @@
     - [Advancement Type: Scale Value](Advancement-Type-Scale-Value)
     - [Advancement Type: Size](Advancement-Type-Size)
     - [Advancement Type: Trait](Advancement-Type-Trait)
-- Tutorials
-  - [Custom Races](Custom-Race-Tutorial)
 - [Awards](Awards)
+- [Compendium Browser](Compendium-Browser)
 - [Dynamic Module Art](Dynamic-Module-Art)
 - [Enchantment](Enchantment)
 - [Enrichers](Enrichers)
 - [Frequently Asked Questions](FAQ)
 - [Hooks](Hooks)
 - [Roll Formulas](Roll-Formulas)
-- [Modifying Your Game with World Scripts](Modifying-Your-Game-with-Scripts)
 - [Summoning](Summoning)
-- [Contributing to the Wiki](Contributing-to-the-Wiki)
+- Tutorials
+  - [Custom Classes](Custom-Class-Advancement)
+  - [Custom Races](Custom-Race-Tutorial)
+  - [Modifying Your Game with World Scripts](Modifying-Your-Game-with-Scripts)
+
+This wiki accepts community updates. Check out the [Contributing to the Wiki](Contributing-to-the-Wiki) guide for information on how to make a change.
