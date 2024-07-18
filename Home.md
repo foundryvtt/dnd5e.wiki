@@ -18,6 +18,7 @@
 - [Enrichers](Enrichers)
 - [Frequently Asked Questions](FAQ)
 - [Hooks](Hooks)
+- [Journal Pages](Journal-Pages)
 - [Roll Formulas](Roll-Formulas)
 - [Summoning](Summoning)
 - Tutorials
