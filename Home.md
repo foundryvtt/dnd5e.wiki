@@ -21,6 +21,7 @@
 - [Journal Pages](Journal-Pages)
 - [Roll Formulas](Roll-Formulas)
 - [Summoning](Summoning)
+- [System HTML](System-HTML)
 - Tutorials
   - [Custom Classes](Custom-Class-Advancement)
   - [Custom Races](Custom-Race-Tutorial)
