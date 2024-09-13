@@ -1,6 +1,16 @@
 # Welcome to the DnD5e FoundryVTT Wiki
 
 - [Active Effects Guide](Active-Effect-Guide)
+- [Activities Overview](Activities)
+  - Activity Types
+    - [Activity Type: Attack](Activity-Type-Attack)
+    - [Activity Type: Check](Activity-Type-Check)
+    - [Activity Type: Damage](Activity-Type-Damage)
+    - [Activity Type: Enchant](Activity-Type-Enchant)
+    - [Activity Type: Heal](Activity-Type-Heal)
+    - [Activity Type: Save](Activity-Type-Save)
+    - [Activity Type: Summon](Activity-Type-Summon)
+    - [Activity Type: Utility](Activity-Type-Utility)
 - [Advancement Overview](Advancement)
   - [Advancement User Guide](Advancement-User-Guide)
   - Advancement Types
@@ -20,7 +30,6 @@
 - [Hooks](Hooks)
 - [Journal Pages](Journal-Pages)
 - [Roll Formulas](Roll-Formulas)
-- [Summoning](Summoning)
 - [System HTML](System-HTML)
 - Tutorials
   - [Custom Classes](Custom-Class-Advancement)
