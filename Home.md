@@ -29,6 +29,7 @@
 - [Frequently Asked Questions](FAQ)
 - [Hooks](Hooks)
 - [Journal Pages](Journal-Pages)
+- [Module Registration](Module-Registration)
 - [Roll Formulas](Roll-Formulas)
 - [System HTML](System-HTML)
 - Tutorials
