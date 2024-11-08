@@ -4,9 +4,11 @@
 - [Activities Overview](Activities)
   - Activity Types
     - [Activity Type: Attack](Activity-Type-Attack)
+    - [Activity Type: Cast](Activity-Type-Cast)
     - [Activity Type: Check](Activity-Type-Check)
     - [Activity Type: Damage](Activity-Type-Damage)
     - [Activity Type: Enchant](Activity-Type-Enchant)
+    - [Activity Type: Forward](Activity-Type-Forward)
     - [Activity Type: Heal](Activity-Type-Heal)
     - [Activity Type: Save](Activity-Type-Save)
     - [Activity Type: Summon](Activity-Type-Summon)
