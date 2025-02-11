@@ -29,6 +29,7 @@
 - [Dynamic Module Art](Dynamic-Module-Art)
 - [Enchantment](Enchantment)
 - [Enrichers](Enrichers)
+  - [Embeds](Embeds)
 - [Frequently Asked Questions](FAQ)
 - [Hooks](Hooks)
 - [Journal Pages](Journal-Pages)
