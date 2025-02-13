@@ -33,9 +33,11 @@
 - [Frequently Asked Questions](FAQ)
 - [Hooks](Hooks)
 - [Journal Pages](Journal-Pages)
-- [Module Registration](Module-Registration)
+- Module Development
+  - [Module Registration](Module-Registration)
+  - [System HTML](System-HTML)
+  - [Table of Contents](Table-of-Contents)
 - [Roll Formulas](Roll-Formulas)
-- [System HTML](System-HTML)
 - Tutorials
   - [Custom Classes](Custom-Class-Advancement)
   - [Custom Races](Custom-Race-Tutorial)
