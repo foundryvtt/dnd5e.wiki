@@ -12,7 +12,8 @@
     - [Activity Type: Heal](Activity-Type-Heal)
     - [Activity Type: Save](Activity-Type-Save)
     - [Activity Type: Summon](Activity-Type-Summon)
-    - [Activity Type: Utility](Activity-Type-Utility)
+    - [Activity Type: Transform](Activity-Type-Transform)
+    - [Activity Type: Use](Activity-Type-Utility)
 - [Advancement Overview](Advancement)
   - [Advancement User Guide](Advancement-User-Guide)
   - Advancement Types
@@ -38,6 +39,7 @@
   - [System HTML](System-HTML)
   - [Table of Contents](Table-of-Contents)
 - [Roll Formulas](Roll-Formulas)
+- [Transformation](Transformation)
 - Tutorials
   - [Custom Classes](Custom-Class-Advancement)
   - [Custom Races](Custom-Race-Tutorial)
