@@ -26,6 +26,7 @@
     - [Advancement Type: Subclass](Advancement-Type-Subclass)
     - [Advancement Type: Trait](Advancement-Type-Trait)
 - [Awards](Awards)
+- [Calendar](Calendar)
 - [Compendium Browser](Compendium-Browser)
 - [Dynamic Module Art](Dynamic-Module-Art)
 - [Enchantment](Enchantment)
