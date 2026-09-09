@@ -36,6 +36,7 @@
 - [Hooks](Hooks)
 - [Journal Pages](Journal-Pages)
 - Module Development
+  - [Linking Class Spells](Linking-Class-Spells)
   - [Module Registration](Module-Registration)
   - [System HTML](System-HTML)
   - [Table of Contents](Table-of-Contents)
