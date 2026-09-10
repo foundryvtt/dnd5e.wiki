@@ -1,6 +1,10 @@
 # Welcome to the DnD5e FoundryVTT Wiki
 
-- [Active Effects Guide](Active-Effect-Guide)
+- [Active Effects Overview](Active-Effects)
+  - [Attribute Keys & Values (base effects)](Active-Effect-Guide)
+  - [Attribute Keys & Values (enchantment effects)](Enchantment)
+  - [Conditions Format](Filters)
+  - [Rule Change Types](Active-Effect-Rules)
 - [Activities Overview](Activities)
   - Activity Types
     - [Activity Type: Attack](Activity-Type-Attack)
@@ -32,6 +36,7 @@
 - [Enchantment](Enchantment)
 - [Enrichers](Enrichers)
   - [Embeds](Embeds)
+- [Filters](Filters)
 - [Frequently Asked Questions](FAQ)
 - [Hooks](Hooks)
 - [Journal Pages](Journal-Pages)
