@@ -16,6 +16,7 @@
     - [Activity Type: Heal](Activity-Type-Heal)
     - [Activity Type: Save](Activity-Type-Save)
     - [Activity Type: Summon](Activity-Type-Summon)
+    - [Activity Type: Teleport](Activity-Type-Teleport)
     - [Activity Type: Transform](Activity-Type-Transform)
     - [Activity Type: Use](Activity-Type-Utility)
 - [Advancement Overview](Advancement)
@@ -42,7 +43,7 @@
 - [Hooks](Hooks)
 - [Journal Pages](Journal-Pages)
 - Module Development
-  - [Adventurer Importer](Adventure-Importer)
+  - [Adventure Importer](Adventure-Importer)
   - [Linking Class Spells](Linking-Class-Spells)
   - [Module Registration](Module-Registration)
   - [System HTML](System-HTML)

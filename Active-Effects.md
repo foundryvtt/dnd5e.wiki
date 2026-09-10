@@ -39,7 +39,7 @@ When active effects are applied to an actor or item, their change values are lef
 - Origin: Attribute strings are replaced using static data from the actor applying the effect
 - Target: Attribute strings are replaced using static data from the actor to which the effect is being applied
 
-![Active Effect Replacement Options](https://raw.githubusercontent.com/foundryvtt/dnd5e/publish-wiki/wiki/images/effect/effect-change-replacement.jpg)
+![Active Effect Replacement Options](https://raw.githubusercontent.com/foundryvtt/dnd5e/publish-wiki/wiki/images/effects/effect-change-replacement.jpg)
 
 ## Active Effect Compendium
 
