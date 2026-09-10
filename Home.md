@@ -42,6 +42,7 @@
 - [Hooks](Hooks)
 - [Journal Pages](Journal-Pages)
 - Module Development
+  - [Adventurer Importer](Adventure-Importer)
   - [Linking Class Spells](Linking-Class-Spells)
   - [Module Registration](Module-Registration)
   - [System HTML](System-HTML)
