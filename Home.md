@@ -25,6 +25,7 @@
     - [Advancement Type: Choose Items](Advancement-Type-Item-Choice)
     - [Advancement Type: Grant Items](Advancement-Type-Item-Grant)
     - [Advancement Type: Hit Points](Advancement-Type-Hit-Points)
+    - [Advancement Type: Modify Items](Advancement-Type-Modify-Items)
     - [Advancement Type: Scale Value](Advancement-Type-Scale-Value)
     - [Advancement Type: Size](Advancement-Type-Size)
     - [Advancement Type: Subclass](Advancement-Type-Subclass)
