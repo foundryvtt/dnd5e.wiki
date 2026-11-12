@@ -19,6 +19,7 @@
     - [Activity Type: Teleport](Activity-Type-Teleport)
     - [Activity Type: Transform](Activity-Type-Transform)
     - [Activity Type: Use](Activity-Type-Utility)
+  - [Activity Behaviors](Activity-Behaviors)
 - [Advancement Overview](Advancement)
   - [Advancement User Guide](Advancement-User-Guide)
   - Advancement Types
